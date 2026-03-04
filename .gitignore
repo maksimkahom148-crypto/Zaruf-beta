@@ -1,0 +1,44 @@
+# Это стандартный .gitignore для Unity проектов
+# Источник: https://github.com/github/gitignore/blob/main/Unity.gitignore [citation:2]
+
+# Папки, которые генерирует Unity автоматически. Их сохранять НЕ НАДО.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Папки с памятью (могут быть огромными)
+/[Mm]emoryCaptures/
+
+# Файлы, которые создают среды разработки (Visual Studio, Rider и т.д.)
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+.vs/
+
+# Сгенерированные файлы от некоторых плагинов
+/[Aa]ssets/Plugins/Editor/JetBrains*
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Файлы с информацией о крашах
+sysinfo.txt
+
+# Готовые сборки игры (их тоже не храним в коде)
+*.apk
+*.aab
+*.unitypackage
